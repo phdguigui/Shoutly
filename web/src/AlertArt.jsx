@@ -1,9 +1,9 @@
-export function AlertArt() {
-  console.log("teste");
+import img from "./images/stage.png";
 
+export function AlertArt() {
   return (
-    <div>
-      <h1>Alert Art</h1>
+    <div style={{ justifyContent: "center", alignItems: "center" }}>
+      <img src={img} />
     </div>
   );
 }
