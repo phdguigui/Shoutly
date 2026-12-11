@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.SignalR;
 
-namespace Shoutly.API.Hubs
+namespace Shoutly.API.Hubs.OverlayHub
 {
     public class OverlayHub : Hub
     {

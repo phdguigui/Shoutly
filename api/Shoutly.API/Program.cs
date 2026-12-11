@@ -1,12 +1,16 @@
-using Shoutly.API.Hubs;
+using Shoutly.API;
+using Shoutly.API.Hubs.OverlayHub;
+using Shoutly.Application;
 
 var builder = WebApplication.CreateBuilder(args);
-
-// Add services to the container.
 
 builder.Services.AddControllers();
 
 builder.Services.AddSwaggerGen();
+
+// Add services to the container.
+builder.Services.AddApi();
+builder.Services.AddApplication();
 
 builder.Services.AddSignalR();
 

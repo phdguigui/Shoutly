@@ -2,5 +2,6 @@
 {
     public interface IOverlayService
     {
+        public Task NotifyResub(string code);
     }
 }
