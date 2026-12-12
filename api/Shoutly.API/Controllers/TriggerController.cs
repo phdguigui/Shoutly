@@ -14,9 +14,9 @@ namespace Shoutly.API.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> TriggerEvent()
+        public async Task<IActionResult> TriggerEvent([FromQuery] string streamerCode)
         {
-            await _overlayService.NotifyResub("12345");
+            await _overlayService.NotifyResub(streamerCode);
 
             return await Task.FromResult(Ok("Event triggered successfully."));
         }
