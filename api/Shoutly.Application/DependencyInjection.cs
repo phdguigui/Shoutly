@@ -1,6 +1,4 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
-using Shoutly.Application.Interfaces;
-using Shoutly.Application.Services;
 
 namespace Shoutly.Application
 {
@@ -8,8 +6,6 @@ namespace Shoutly.Application
     {
         public static IServiceCollection AddApplication(this IServiceCollection services)
         {
-            services.AddScoped<IOverlayService, OverlayService>();
-
             return services;
         }
     }
